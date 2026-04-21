@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+data/product_info.csv
+.streamlit/
+
+# Frontend (Vite & node_modules)
+node_modules/
+dist/
+.vite/
+*.log
